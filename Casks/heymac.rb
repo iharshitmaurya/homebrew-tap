@@ -1,6 +1,6 @@
 cask "heymac" do
-  version "1.0.7"
-  sha256 "df6a7d294e72de36914ee7140856a5bd2e78a50ca2b70db2c4df18b9f86a3dc9"
+  version "1.0.8"
+  sha256 "714f662449603e4202355c1c95436cc9e2953175a95a8400c79f30022e263cf8"
 
   url "https://github.com/iharshitmaurya/HeyMac/releases/download/v#{version}/HeyMac-#{version}.dmg"
   name "Hey Mac"
